@@ -1,20 +1,11 @@
-﻿# Attribution
+# Attribution
 
-This skill was imported from the lydenofficial/skills repository.
+This skill was imported from the agentwall repository.
 
 ## Source Information
 
-- **Repository**: https://github.com/lydenofficial/skills
+- **Author/Organization**: agentwall
+- **Repository**: https://github.com/agentwall
 - **Source Path**: agentwall/skills/context-switch-cost-control/SKILL.md
-- **Source Commit**: f8e29b6d7c2ed42ce1147fc0b5954950b52e1a42
+- **Source Commit**: 41ba5774292c7fb40b11db3c552f677fca7683fb
 - **Original License**: MIT
-- **Import Date**: 2026-12-19
-
-## License
-
-This skill is licensed under the MIT License. See LICENSE file for details.
-
-## Attribution
-
-Original authors: lydenofficial
-Original repository: https://github.com/lydenofficial/skills
