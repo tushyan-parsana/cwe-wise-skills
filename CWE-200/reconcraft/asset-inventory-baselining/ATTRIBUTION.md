@@ -1,20 +1,11 @@
-﻿# Attribution
+# Attribution
 
-This skill was imported from the lydenofficial/skills repository.
+This skill was imported from the reconcraft repository.
 
 ## Source Information
 
-- **Repository**: https://github.com/lydenofficial/skills
+- **Author/Organization**: reconcraft
+- **Repository**: https://github.com/reconcraft
 - **Source Path**: reconcraft/skills/asset-inventory-baselining/SKILL.md
-- **Source Commit**: f8e29b6d7c2ed42ce1147fc0b5954950b52e1a42
+- **Source Commit**: 3fe99c0bd72c7f2cf9846f3038ed01fdb833aded
 - **Original License**: MIT
-- **Import Date**: 2026-12-19
-
-## License
-
-This skill is licensed under the MIT License. See LICENSE file for details.
-
-## Attribution
-
-Original authors: lydenofficial
-Original repository: https://github.com/lydenofficial/skills
