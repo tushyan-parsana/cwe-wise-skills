@@ -1,20 +1,11 @@
-﻿# Attribution
+# Attribution
 
-This skill was imported from the lydenofficial/skills repository.
+This skill was imported from the web3-bug-bounty-hunting-ai-skills repository.
 
 ## Source Information
 
-- **Repository**: https://github.com/lydenofficial/skills
+- **Author/Organization**: web3-bug-bounty-hunting-ai-skills
+- **Repository**: https://github.com/web3-bug-bounty-hunting-ai-skills
 - **Source Path**: web3-bug-bounty-hunting-ai-skills/web3-methodology-research/SKILL.md
-- **Source Commit**: f8e29b6d7c2ed42ce1147fc0b5954950b52e1a42
+- **Source Commit**: 10dab794776c85f7de83c48d856193a7ef4679d2
 - **Original License**: MIT
-- **Import Date**: 2026-12-19
-
-## License
-
-This skill is licensed under the MIT License. See LICENSE file for details.
-
-## Attribution
-
-Original authors: lydenofficial
-Original repository: https://github.com/lydenofficial/skills
