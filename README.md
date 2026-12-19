@@ -1,69 +1,179 @@
-# Defensive skills by CWE
+# CWE-Wise-Skills
 
-[Browse all 252 CWE folders by number and name](classification/CWE-folders.md)
+[![CWE Directories](https://img.shields.io/badge/CWE%20Directories-374-blue.svg)](#repository-statistics)
+[![SKILL.md Files](https://img.shields.io/badge/SKILL.md%20Files-28%2C086-green.svg)](#repository-statistics)
+[![Root License](https://img.shields.io/badge/Root%20License-MIT-lightgrey.svg)](#licensing-and-attribution)
 
-Each folder groups code review and remediation skills by the weakness they address. The source links identify the exact upstream versions. The classifications describe the subject of each skill. Upstream fixes have not been tested, and some examples labeled secure still contain the vulnerable pattern.
+A curated, provenance-tracked collection of cybersecurity skills for AI coding and security agents, organized around the Common Weakness Enumeration (CWE) taxonomy.
 
-| CWE folder | Skill | Source |
-| --- | --- | --- |
-| [CWE-22 Path Traversal](CWE-22%20Path%20Traversal/) | [Improper Limitation of a Pathname to a Restricted Directory (Path Traversal)](CWE-22%20Path%20Traversal/cwe-22-path-traversal/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-22-path-traversal/SKILL.md) |
-| [CWE-77 Command Injection](CWE-77%20Command%20Injection/) | [Improper Neutralization of Special Elements used in a Command (Command Injection)](CWE-77%20Command%20Injection/cwe-77-command-injection/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-77-command-injection/SKILL.md) |
-| [CWE-78 OS Command Injection](CWE-78%20OS%20Command%20Injection/) | [Improper Neutralization of OS Command](CWE-78%20OS%20Command%20Injection/cwe-78-os-command-injection/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-78-os-command-injection/SKILL.md) |
-| [CWE-79 XSS](CWE-79%20XSS/) | [Improper Neutralization of Input During Web Page Generation (XSS)](CWE-79%20XSS/cwe-79-xss/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-79-xss/SKILL.md) |
-| [CWE-89 SQL Injection](CWE-89%20SQL%20Injection/) | [Improper Neutralization of Special Elements used in an SQL Command](CWE-89%20SQL%20Injection/cwe-89-sql-injection/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-89-sql-injection/SKILL.md) |
-| [CWE-90 LDAP Injection](CWE-90%20LDAP%20Injection/) | [LDAP Injection](CWE-90%20LDAP%20Injection/cwe-90-ldap-injection/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-90-ldap-injection/SKILL.md) |
-| [CWE-91 XML Injection](CWE-91%20XML%20Injection/) | [XML Injection](CWE-91%20XML%20Injection/cwe-91-xml-injection/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-91-xml-injection/SKILL.md) |
-| [CWE-93 CRLF Injection](CWE-93%20CRLF%20Injection/) | [CRLF Injection](CWE-93%20CRLF%20Injection/cwe-93-crlf-injection/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-93-crlf-injection/SKILL.md) |
-| [CWE-94 Code Injection](CWE-94%20Code%20Injection/) | [Code Injection](CWE-94%20Code%20Injection/cwe-94-code-injection/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-94-code-injection/SKILL.md) |
-| [CWE-113 HTTP Header CRLF Injection](CWE-113%20HTTP%20Header%20CRLF%20Injection/) | [HTTP Response Splitting](CWE-113%20HTTP%20Header%20CRLF%20Injection/cwe-113-http-response-splitting/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-113-http-response-splitting/SKILL.md) |
-| [CWE-190 Integer Overflow](CWE-190%20Integer%20Overflow/) | [Integer Overflow](CWE-190%20Integer%20Overflow/cwe-190-integer-overflow/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-190-integer-overflow/SKILL.md) |
-| [CWE-191 Integer Underflow](CWE-191%20Integer%20Underflow/) | [Integer Underflow](CWE-191%20Integer%20Underflow/cwe-191-integer-underflow/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-191-integer-underflow/SKILL.md) |
-| [CWE-200 Sensitive Information Exposure](CWE-200%20Sensitive%20Information%20Exposure/) | [Information Exposure](CWE-200%20Sensitive%20Information%20Exposure/cwe-200-information-exposure/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-200-information-exposure/SKILL.md) |
-| [CWE-209 Sensitive Data in Error Messages](CWE-209%20Sensitive%20Data%20in%20Error%20Messages/) | [Information Exposure Through Error Message](CWE-209%20Sensitive%20Data%20in%20Error%20Messages/cwe-209-error-message-exposure/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-209-error-message-exposure/SKILL.md) |
-| [CWE-259 Hardcoded Password](CWE-259%20Hardcoded%20Password/) | [Hardcoded Password](CWE-259%20Hardcoded%20Password/cwe-259-hardcoded-password/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-259-hardcoded-password/SKILL.md) |
-| [CWE-284 Improper Access Control](CWE-284%20Improper%20Access%20Control/) | [Improper Access Control](CWE-284%20Improper%20Access%20Control/cwe-284-improper-access-control/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-284-improper-access-control/SKILL.md) |
-| [CWE-287 Improper Authentication](CWE-287%20Improper%20Authentication/) | [Improper Authentication](CWE-287%20Improper%20Authentication/cwe-287-improper-authentication/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-287-improper-authentication/SKILL.md) |
-| [CWE-295 Improper Certificate Validation](CWE-295%20Improper%20Certificate%20Validation/) | [Insecure TLS/SSL Configuration](CWE-295%20Improper%20Certificate%20Validation/cwe-295-insecure-tls-trust-manager/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-295-insecure-tls-trust-manager/SKILL.md) |
-| [CWE-306 Missing Authentication](CWE-306%20Missing%20Authentication/) | [Missing Authentication for Critical Function](CWE-306%20Missing%20Authentication/cwe-306-missing-authentication/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-306-missing-authentication/SKILL.md) |
-| [CWE-307 Excessive Authentication Attempts](CWE-307%20Excessive%20Authentication%20Attempts/) | [Improper Restriction of Excessive Authentication Attempts](CWE-307%20Excessive%20Authentication%20Attempts/cwe-307-brute-force-protection/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-307-brute-force-protection/SKILL.md) |
-| [CWE-311 Missing Encryption](CWE-311%20Missing%20Encryption/) | [Missing Encryption of Sensitive Data](CWE-311%20Missing%20Encryption/cwe-311-non-encrypted-storage/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-311-non-encrypted-storage/SKILL.md) |
-| [CWE-319 Cleartext Transmission](CWE-319%20Cleartext%20Transmission/) | [Cleartext Transmission of Sensitive Information](CWE-319%20Cleartext%20Transmission/cwe-319-cleartext-transmission/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-319-cleartext-transmission/SKILL.md) |
-| [CWE-321 Hardcoded Cryptographic Key](CWE-321%20Hardcoded%20Cryptographic%20Key/) | [Hard-coded Cryptographic Key](CWE-321%20Hardcoded%20Cryptographic%20Key/cwe-321-hardcoded-crypto-key/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-321-hardcoded-crypto-key/SKILL.md) |
-| [CWE-326 Inadequate Encryption Strength](CWE-326%20Inadequate%20Encryption%20Strength/) | [Inadequate Encryption Strength](CWE-326%20Inadequate%20Encryption%20Strength/cwe-326-inadequate-encryption-strength/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-326-inadequate-encryption-strength/SKILL.md) |
-| [CWE-327 Weak Cryptographic Algorithm](CWE-327%20Weak%20Cryptographic%20Algorithm/) | [Use of a Broken or Risky Cryptographic Algorithm](CWE-327%20Weak%20Cryptographic%20Algorithm/cwe-327-weak-cryptography/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-327-weak-cryptography/SKILL.md) |
-| [CWE-328 Weak Hash](CWE-328%20Weak%20Hash/) | [Weak Hash Algorithm (MD5/SHA1)](CWE-328%20Weak%20Hash/cwe-328-weak-hash-algorithm/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-328-weak-hash-algorithm/SKILL.md) |
-| [CWE-329 Predictable CBC IV](CWE-329%20Predictable%20CBC%20IV/) | [Missing Random IV in CBC Mode](CWE-329%20Predictable%20CBC%20IV/cwe-329-missing-random-iv/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-329-missing-random-iv/SKILL.md) |
-| [CWE-330 Insufficient Randomness](CWE-330%20Insufficient%20Randomness/) | [Use of Insufficiently Random Values](CWE-330%20Insufficient%20Randomness/cwe-330-weak-prng/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-330-weak-prng/SKILL.md) |
-| [CWE-347 Improper Signature Verification](CWE-347%20Improper%20Signature%20Verification/) | [JWT Signature Bypass](CWE-347%20Improper%20Signature%20Verification/cwe-347-jwt-signature-bypass/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-347-jwt-signature-bypass/SKILL.md) |
-| [CWE-359 Private Information Exposure](CWE-359%20Private%20Information%20Exposure/) | [Privacy Violation](CWE-359%20Private%20Information%20Exposure/cwe-359-privacy-violation/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-359-privacy-violation/SKILL.md) |
-| [CWE-362 Race Condition](CWE-362%20Race%20Condition/) | [Race Condition](CWE-362%20Race%20Condition/cwe-362-race-condition/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-362-race-condition/SKILL.md) |
-| [CWE-367 TOCTOU Race Condition](CWE-367%20TOCTOU%20Race%20Condition/) | [Race Condition (TOCTOU)](CWE-367%20TOCTOU%20Race%20Condition/cwe-367-race-condition-toctou/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-367-race-condition-toctou/SKILL.md) |
-| [CWE-369 Divide by Zero](CWE-369%20Divide%20by%20Zero/) | [Divide By Zero](CWE-369%20Divide%20by%20Zero/cwe-369-divide-by-zero/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-369-divide-by-zero/SKILL.md) |
-| [CWE-377 Insecure Temporary File](CWE-377%20Insecure%20Temporary%20File/) | [Insecure Temporary File](CWE-377%20Insecure%20Temporary%20File/cwe-377-insecure-temporary-file/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-377-insecure-temporary-file/SKILL.md) |
-| [CWE-400 Resource Exhaustion](CWE-400%20Resource%20Exhaustion/) | [Uncontrolled Resource Consumption](CWE-400%20Resource%20Exhaustion/cwe-400-resource-exhaustion/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-400-resource-exhaustion/SKILL.md) |
-| [CWE-434 Unrestricted File Upload](CWE-434%20Unrestricted%20File%20Upload/) | [Unrestricted Upload of File with Dangerous Type](CWE-434%20Unrestricted%20File%20Upload/cwe-434-unrestricted-file-upload/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-434-unrestricted-file-upload/SKILL.md) |
-| [CWE-501 Trust Boundary Violation](CWE-501%20Trust%20Boundary%20Violation/) | [Trust Boundary Violation](CWE-501%20Trust%20Boundary%20Violation/cwe-501-trust-boundary-violation/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-501-trust-boundary-violation/SKILL.md) |
-| [CWE-522 Insufficient Credential Protection](CWE-522%20Insufficient%20Credential%20Protection/) | [Insufficiently Protected Credentials](CWE-522%20Insufficient%20Credential%20Protection/cwe-522-insufficiently-protected-credentials/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-522-insufficiently-protected-credentials/SKILL.md) |
-| [CWE-532 Sensitive Data in Logs](CWE-532%20Sensitive%20Data%20in%20Logs/) | [Sensitive Information in Logs](CWE-532%20Sensitive%20Data%20in%20Logs/cwe-532-sensitive-info-in-logs/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-532-sensitive-info-in-logs/SKILL.md) |
-| [CWE-552 Externally Accessible Files](CWE-552%20Externally%20Accessible%20Files/) | [Files Accessible to External Parties](CWE-552%20Externally%20Accessible%20Files/cwe-552-files-accessible-externally/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-552-files-accessible-externally/SKILL.md) |
-| [CWE-601 Open Redirect](CWE-601%20Open%20Redirect/) | [URL Redirection to Untrusted Site (Open Redirect)](CWE-601%20Open%20Redirect/cwe-601-open-redirect/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-601-open-redirect/SKILL.md) |
-| [CWE-606 Unchecked Loop Condition](CWE-606%20Unchecked%20Loop%20Condition/) | [Unchecked Input for Loop Condition](CWE-606%20Unchecked%20Loop%20Condition/cwe-606-unchecked-loop-condition/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-606-unchecked-loop-condition/SKILL.md) |
-| [CWE-613 Insufficient Session Expiration](CWE-613%20Insufficient%20Session%20Expiration/) | [Insufficient Session Expiration](CWE-613%20Insufficient%20Session%20Expiration/cwe-613-insufficient-session-expiration/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-613-insufficient-session-expiration/SKILL.md) |
-| [CWE-643 XPath Injection](CWE-643%20XPath%20Injection/) | [XPath Injection](CWE-643%20XPath%20Injection/cwe-643-xpath-injection/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-643-xpath-injection/SKILL.md) |
-| [CWE-693 Protection Mechanism Failure](CWE-693%20Protection%20Mechanism%20Failure/) | [Missing Security Headers (Clickjacking)](CWE-693%20Protection%20Mechanism%20Failure/cwe-693-missing-security-headers/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-693-missing-security-headers/SKILL.md) |
-| [CWE-732 Incorrect Resource Permissions](CWE-732%20Incorrect%20Resource%20Permissions/) | [Improper File Permissions](CWE-732%20Incorrect%20Resource%20Permissions/cwe-732-improper-file-permissions/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-732-improper-file-permissions/SKILL.md) |
-| [CWE-776 XML Entity Expansion](CWE-776%20XML%20Entity%20Expansion/) | [XML Entity Expansion (Billion Laughs)](CWE-776%20XML%20Entity%20Expansion/cwe-776-xml-entity-expansion/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-776-xml-entity-expansion/SKILL.md) |
-| [CWE-780 RSA Without OAEP](CWE-780%20RSA%20Without%20OAEP/) | [RSA Without OAEP Padding](CWE-780%20RSA%20Without%20OAEP/cwe-780-rsa-without-oaep/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-780-rsa-without-oaep/SKILL.md) |
-| [CWE-798 Hardcoded Credentials](CWE-798%20Hardcoded%20Credentials/) | [Hardcoded Credentials](CWE-798%20Hardcoded%20Credentials/cwe-798-hardcoded-credentials/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-798-hardcoded-credentials/SKILL.md) |
-| [CWE-820 Missing Synchronization](CWE-820%20Missing%20Synchronization/) | [Missing Synchronization](CWE-820%20Missing%20Synchronization/cwe-820-unsynchronized-access/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-820-unsynchronized-access/SKILL.md) |
-| [CWE-833 Deadlock](CWE-833%20Deadlock/) | [Deadlock](CWE-833%20Deadlock/cwe-833-deadlock/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-833-deadlock/SKILL.md) |
-| [CWE-917 Expression Language Injection](CWE-917%20Expression%20Language%20Injection/) | [Expression Language Injection](CWE-917%20Expression%20Language%20Injection/cwe-917-expression-language-injection/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-917-expression-language-injection/SKILL.md) |
-| [CWE-1333 ReDoS](CWE-1333%20ReDoS/) | [ReDoS (Regular Expression Denial of Service)](CWE-1333%20ReDoS/cwe-1333-redos/SKILL.md) | [DevelopersCoffee](https://github.com/DevelopersCoffee/java-cwe-security-skills/blob/60c5b3da63fba9deb9299ee5852a22aa7aed21b5/cwe-1333-redos/SKILL.md) |
-| [CWE-20 Improper Input Validation](CWE-20%20Improper%20Input%20Validation/) | [input-validation](CWE-20%20Improper%20Input%20Validation/input-validation/SKILL.md) | [hack23/homepage](https://github.com/hack23/homepage/blob/61cba4e37ab98d88b7f886d92ee4c256842a4743/.github/skills/security/input-validation/SKILL.md) |
-| [CWE-284 Improper Access Control](CWE-284%20Improper%20Access%20Control/) | [access-control](CWE-284%20Improper%20Access%20Control/access-control/SKILL.md) | [hack23/homepage](https://github.com/hack23/homepage/blob/61cba4e37ab98d88b7f886d92ee4c256842a4743/.github/skills/security/access-control/SKILL.md) |
-| [CWE-798 Hardcoded Credentials](CWE-798%20Hardcoded%20Credentials/) | [secrets-scan](CWE-798%20Hardcoded%20Credentials/secrets-scan/SKILL.md) | [owasp/secure-agent-playbook](https://github.com/owasp/secure-agent-playbook/blob/65d4efd2cd0b081d52101e9708792b944e4ddebb/plugins/code-security-skills/skills/secrets-scan/SKILL.md) |
-| [CWE-208 Timing Side Channel](CWE-208%20Timing%20Side%20Channel/) | [constant-time-analysis](CWE-208%20Timing%20Side%20Channel/constant-time-analysis/SKILL.md) | [trailofbits/skills](https://github.com/trailofbits/skills/blob/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/constant-time-analysis/skills/constant-time-analysis/SKILL.md) |
+---
 
-Files are copied verbatim. The OWASP secrets-scan skill is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Trail of Bits skill uses [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This collection contains skill documents. For companion tools such as the constant-time analyzer, see the pinned upstream source.
+## Table of Contents
 
-**CWE-89 review note.** The first example under “Secure Implementation” still builds SQL by concatenating user input. Use a parameterized query for that operation.
+- [Project Overview](#project-overview)
+- [Purpose and Goals](#purpose-and-goals)
+- [Key Features](#key-features)
+- [Repository Statistics](#repository-statistics)
+- [CWE Directory Structure](#cwe-directory-structure)
+- [Skill Organization and Naming Convention](#skill-organization-and-naming-convention)
+- [How to Browse and Find Skills](#how-to-browse-and-find-skills)
+- [How to Use These Skills](#how-to-use-these-skills)
+- [Example Skill Directory and File Structure](#example-skill-directory-and-file-structure)
+- [Supported File Types](#supported-file-types)
+- [Licensing and Attribution](#licensing-and-attribution)
+- [Security and Responsible Use](#security-and-responsible-use)
+- [Contribution Guidelines](#contribution-guidelines)
+- [Quality and Duplicate-Checking Policy](#quality-and-duplicate-checking-policy)
+- [Disclaimer](#disclaimer)
+- [Acknowledgments](#acknowledgments)
+
+---
+
+## Project Overview
+
+**CWE-Wise-Skills** aggregates, normalizes, and organizes cybersecurity skills (`SKILL.md` playbooks, secure code review guides, vulnerability hunting workflows, and helper Python scripts) by the primary software or security weakness they address.
+
+Rather than scattering security prompts across unrelated repositories, CWE-Wise-Skills maps weakness-specific skills to **CWE** identifiers and preserves upstream commit provenance, per-skill `LICENSE` files, and `ATTRIBUTION.md` records wherever applicable.
+
+## Purpose and Goals
+
+- **Taxonomy-first organization**: Group vulnerability discovery, SAST review, and remediation skills by CWE ID so practitioners and AI agents can locate relevant guidance quickly.
+- **Supply-chain transparency**: Maintain verifiable upstream repository URLs, immutable source commit SHAs, original file paths, and license notices.
+- **Safe curation**: Filter out unverified, unlicensed, duplicate, or unsafe content before integration.
+
+## Key Features
+
+- **Broad CWE coverage** across **374** CWE-organized top-level directories (**122** `CWE-<id>/` directories and **252** descriptive `CWE-<id> <Name>/` directories).
+- **Structured skill format** centered on `SKILL.md` instructions, optional `references/`, and optional `.py` helper scripts.
+- **Per-skill provenance & licensing** with **2,244** `LICENSE` files and **1,372** `ATTRIBUTION.md` records across the repository.
+- **Classification index** in [`classification/`](classification/README.md) for browsing CWE counts and source mappings.
+
+## Repository Statistics
+
+Measured on `main` (`4329402846965df7109e4fc59d4766be58e4b27b`):
+
+| Metric | Verified Count |
+|---|---:|
+| Total tracked files | 41,431 |
+| Total `SKILL.md` files | 28,086 |
+| `SKILL.md` files in `CWE-<id>/` directories | 1,323 |
+| `CWE-<id>/` top-level directories | 122 |
+| `CWE-<id> <Name>/` top-level directories | 252 |
+| Total CWE-organized top-level directories | 374 |
+| Per-skill `LICENSE` files | 2,244 |
+| Per-skill `ATTRIBUTION.md` files | 1,372 |
+
+## CWE Directory Structure
+
+The repository contains both standardized CWE-ID directories and earlier descriptive CWE-named folders, plus general/classification directories:
+
+- `CWE-<id>/` (122 directories, e.g., `CWE-79/`, `CWE-89/`, `CWE-639/`, `CWE-918/`, `CWE-1427/`) — standardized CWE-ID directories used for curated and newly integrated skills.
+- `CWE-<id> <Name>/` (252 directories, e.g., `CWE-22 Path Traversal/`, `CWE-89 SQL Injection/`) — baseline descriptive CWE folders indexed in [`classification/CWE-folders.md`](classification/CWE-folders.md).
+- `GENERAL/`, `Cross-cutting/`, `HIGH/`, `MEDIUM/`, `No-CWE/` — non-CWE or multi-weakness methodology, recon, and triage skills.
+- [`classification/`](classification/README.md) — CWE folder index (`CWE-folders.md`), counts (`cwe-counts.csv`), and source coverage (`source-coverage.csv`).
+
+## Skill Organization and Naming Convention
+
+All newly integrated CWE-mapped skills follow the standardized directory format:
+
+```text
+CWE-<id>/cwe-<id>-<slug>/
+├── SKILL.md
+├── LICENSE
+├── ATTRIBUTION.md
+├── references/        # optional supporting .md documentation
+└── scripts/           # optional .py helper scripts
+```
+
+Legacy imports inside `CWE-<id>/` may use `<CWE-id>/<source-repo>/<slug>/` or `<CWE-id>/<slug>/`.
+
+## How to Browse and Find Skills
+
+1. **By CWE number**: Open the corresponding `CWE-<id>/` directory directly (for example, [`CWE-89/`](CWE-89/) for SQL Injection, [`CWE-639/`](CWE-639/) for IDOR/BOLA, or [`CWE-1427/`](CWE-1427/) for LLM Prompt Injection).
+2. **By CWE index**: Browse [`classification/CWE-folders.md`](classification/CWE-folders.md) for the 252 baseline CWE folder list or [`classification/cwe-counts.csv`](classification/cwe-counts.csv) for counts.
+3. **By search**: Search for `SKILL.md` files or CWE identifiers (`CWE-79`, `CWE-918`, etc.) using GitHub search or `git grep`.
+
+## How to Use These Skills
+
+1. **Select a skill** matching the weakness or review task you are working on.
+2. **Inspect the complete `SKILL.md`** and any files in `references/` or `scripts/` before using them.
+3. **Check `LICENSE` and `ATTRIBUTION.md`** in that skill's directory to confirm applicable redistribution and attribution terms.
+4. **Load the `SKILL.md`** into your AI coding/security assistant (such as Claude Code, Antigravity, Gemini CLI, or Codex) as a skill or reference prompt within an **authorized** testing or code-review scope.
+
+## Example Skill Directory and File Structure
+
+Example from [`CWE-1427/cwe-1427-ai-agent-redteam/`](CWE-1427/cwe-1427-ai-agent-redteam/):
+
+```text
+CWE-1427/cwe-1427-ai-agent-redteam/
+├── ATTRIBUTION.md
+├── LICENSE
+├── SKILL.md
+├── references/
+│   ├── agent-redteam-tooling.md
+│   ├── automated-jailbreak-multiturn.md
+│   ├── excessive-agency-tool-abuse.md
+│   ├── indirect-prompt-injection.md
+│   ├── mcp-tool-poisoning.md
+│   └── memory-context-poisoning.md
+└── scripts/
+    └── ... (.py helper scripts)
+```
+
+Example single-file SAST skill from [`CWE-89/cwe-89-sast-sqli/`](CWE-89/cwe-89-sast-sqli/):
+
+```text
+CWE-89/cwe-89-sast-sqli/
+├── ATTRIBUTION.md
+├── LICENSE
+└── SKILL.md
+```
+
+## Supported File Types
+
+Newly imported skill directories are restricted to:
+
+- `.md` — skill instructions (`SKILL.md`) and supporting documentation (`references/*.md`).
+- `.py` — Python helper or analysis scripts (`scripts/*.py`).
+- `LICENSE` / `ATTRIBUTION.md` — per-skill licensing and provenance records.
+
+Binaries, compiled executables, archives, shell scripts (`.sh`), `node_modules/`, and unrelated assets are excluded from new skill imports.
+
+## Licensing and Attribution
+
+- The repository root [`LICENSE`](LICENSE) is the **MIT License** (covering repository-level scaffolding).
+- **Individual skills do not all share a single license.** Third-party imported skills carry their own per-skill `LICENSE` file (such as MIT or Apache-2.0) and `ATTRIBUTION.md` documenting the upstream repository URL, original source path, immutable commit SHA, author/organization, and applicable license.
+- Additional upstream license texts preserved at the repository root include `LICENSE-AI_SECURITY_SKILLS`, `LICENSE-Anthropic-Cybersecurity`, `LICENSE-Claude-BugHunter`, `LICENSE-DevelopersCoffee`, `LICENSE-SnailSploit-claude-red`, `LICENSE-hack23`, `LICENSE-trailofbits`, and `LICENSE_CyberStrike`.
+- Always check the `LICENSE` and `ATTRIBUTION.md` inside each skill directory before redistributing or modifying that skill.
+
+## Security and Responsible Use
+
+- **Authorized use only**: Use these skills strictly for authorized security testing, defensive code review, vulnerability research, and educational purposes.
+- **Review before execution**: Never blindly execute scripts, payloads, or commands from any skill. Read and validate all `.py` scripts and `.md` instructions in an isolated environment before running them.
+- **No guarantees**: Skills are curated from diverse public upstream repositories; neither safety nor effectiveness is guaranteed for every target or environment.
+
+## Contribution Guidelines
+
+Contributions of new, high-quality, CWE-mapped skills are welcome provided they meet repository standards:
+
+1. **Verifiable provenance**: Include exact upstream repository URL, original file path, and immutable commit SHA in `ATTRIBUTION.md` (if third-party).
+2. **Permissive licensing**: Include the exact upstream `LICENSE` file confirming redistribution and modification are permitted (e.g., MIT, Apache-2.0, BSD). Do not submit skills without clear redistribution rights.
+3. **Accurate CWE mapping**: Place the skill in `CWE-<id>/cwe-<id>-<slug>/` only when the skill clearly addresses that primary weakness.
+4. **Allowed files only**: Include only `.md`, `.py`, `LICENSE`, and `ATTRIBUTION.md`.
+5. **One skill per commit**: Keep each new skill import or remediation isolated in its own commit for clean auditability.
+
+## Quality and Duplicate-Checking Policy
+
+Before accepting new skills:
+
+- **Duplicate prevention**: Candidates are checked against existing destination `SKILL.md` hashes, normalized content hashes, and slugs to avoid exact or redundant duplicates.
+- **Security screening**: Candidates are statically screened for unsafe automation, credential theft, malware/backdoor patterns, hidden Unicode/control characters, and prohibited binaries.
+- **Actionability**: Empty stubs, generic wrappers, and skills lacking substantive technical guidance are held or rejected.
+
+## Disclaimer
+
+This repository is an independent community curation of cybersecurity skills and is **not** affiliated with, endorsed by, or officially maintained by MITRE or the CWE™ program. Upstream examples, fixes, and scripts are provided as-is without warranty; always verify findings and code independently.
+
+## Acknowledgments
+
+Thank you to the open-source security researchers, tool authors, and skill maintainers whose permissively licensed work is attributed in the per-skill `ATTRIBUTION.md` files and root `LICENSE-*` notices across this repository.
