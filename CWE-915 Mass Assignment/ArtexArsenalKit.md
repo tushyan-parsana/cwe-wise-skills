@@ -1,0 +1,11 @@
+# CWE-915 Mass Assignment
+
+[ARTEX overview](../classification/ArtexArsenalKit/README.md) · [Index](../classification/ArtexArsenalKit/index.json) · [MITRE definition](https://cwe.mitre.org/data/definitions/915.html)
+
+Improperly Controlled Modification of Dynamically-Determined Object Attributes
+
+| Topic | Role | Basis | Source line | Record ID prefix |
+| --- | --- | --- | ---: | --- |
+| Source code review | Related | Inferred | 12 | `2615fdf5c620bb04` |
+| Web application controls | Related | Inferred | 29 | `d2842e39a48b5a5b` |
+| Web and API weakness classes | Related | Inferred | 12 | `bf4fc5a1041bbdaa` |
